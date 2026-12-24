@@ -1,0 +1,6 @@
+{
+  "name": "Scold Master AI",
+  "description": "Playful retro comic AI chat companion that roasts first and answers smartly with local history and shareable roast cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

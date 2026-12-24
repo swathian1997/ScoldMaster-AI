@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Scold Master AI</string>
+    <string name="tagline">ASK ANYTHING. GET ROASTED FIRST!</string>
+    <string name="tab_roast_chat">Roast Chat</string>
+    <string name="tab_archives">Archives</string>
+    <string name="tab_hall_of_burns">Hall of Burns</string>
+</resources>
